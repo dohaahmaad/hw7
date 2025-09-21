@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duha Ahmad - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            
+        }
+
+
+        .navbar-brand {
+            font-weight: 700;
+            color: #323131;
+        }
+        
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1030;
+        }
+
+        .hero-section {
+            padding: 150px 0;
+            text-align: left;
+            color: rgb(254, 251, 254);
+            background-image: url(pexels-pixabay-276218.jpg);
+            background-color: #475372;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+.hero-section h1{
+  text-align: left;
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+        .hero-section h1, .hero-section h2 {
+            font-weight: 300;
+            white-space: nowrap; 
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .hero-section h2 {
+            color: #1280fd;
+        }
+        
+        .hero-description {
+            font-size: 30px; 
+             font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .hero-section .btn-primary {
+            background-color: #1280fd;
+            border-color: #1280fd;
+        }
+
+        .hero-section .btn-secondary {
+            background-color: transparent;
+            border-color: #1280fd;
+            color: #1280fd;
+        }
+        
+        .social-icons {
+            display: flex;
+            align-items: center;
+        }
+        
+        .social-icons a {
+            color:#1280fd;
+            font-size: 2rem;
+            margin-right: 20px;
+        }
+        
+        .section-title {
+            color: #1280fd;
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            border-radius: 1rem;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        
+        #about {
+            background-color: #f0f2f5; 
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+        
+        .about-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .services-card .card-body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .services-icon {
+            font-size: 4rem;
+            color:#1280fd;
+        }
+        
+        .projects-section {
+            background-color: #c8ccd7;
+        }
+.projects-card {
+    height: 100%;
+}
+
+        .projects-card .card-body {
+            text-align: center;
+            background-color: #e4dde1;
+        }
+
+        .projects-card img {
+            border-radius: 0.75rem;
+            height: 200px;
+           object-fit: cover;
+        }
+
+        .contact-card .card-body {
+            text-align: center;
+        }
+
+        .contact-icon {
+            font-size: 5rem;
+            color: #1280fd;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Duha Ahmad</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <div class="container">
+        <h1 class="display-4">Hello, I'm Duha Ahmad</h1>
+        <h2 class="display-2 fw-bold">Web Developer</h2>
+        <p class="hero-description">A creative content creator and web developer.</p>
+        
+        <a href="#projects" class="btn btn-primary btn-lg mt-4">View my work</a>
+        
+        <div class="social-icons mt-4">
+          <a href="#"><i class="bi bi-github"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title">About Me</h2>
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-5 text-center mb-4 mb-md-0">
+                    <img src="pexels 3.jpg" alt="صورة ضحى أحمد" class="img-fluid about-image">
+                </div>
+                <div class="col-md-5 text-center text-md-start">
+                    <p class="lead">Welcome to my world! I'm Duha Ahmad, a passionate and creative content creator. I dedicate my time to providing innovative educational courses and digital content that contributes to making a real change in the lives of others. I believe in the power of digital knowledge and work hard to simplify complex information to make it accessible to everyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5">
+      <div class="container">
+        <h2 class="text-center section-title">Services</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0 services-card">
+              <i class="bi bi-pencil-square services-icon mb-3"></i>
+              <h5 class="card-title">Script Writing</h5>
+              <p class="card-text">Research and write scripts for different topics that can be directly recorded for video production</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0 services-card">
+              <i class="bi bi-camera-video services-icon mb-3"></i>
+              <h5 class="card-title">Video Production</h5>
+              <p class="card-text">Record and shoot videos taking into consideration proper settings, followed by production & post-production work</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0 services-card">
+              <i class="bi bi-mortarboard services-icon mb-3"></i>
+              <h5 class="card-title">Curriculum Development</h5>
+              <p class="card-text">Develop complete curriculums for various technical topics to produce digital transformative courses</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-5">
+      <div class="container">
+        <h2 class="text-center section-title">My Technical Skills</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0">
+              <i class="bi bi-code-slash services-icon mb-3"></i>
+              <h5 class="card-title">Front-End Development</h5>
+              <ul class="list-unstyled text-start mx-auto" style="max-width: 250px;">
+                <li><i class="bi bi-caret-right-fill"></i> HTML</li>
+                <li><i class="bi bi-caret-right-fill"></i> CSS</li>
+                <li><i class="bi bi-caret-right-fill"></i> JavaScript</li>
+                <li><i class="bi bi-caret-right-fill"></i> Bootstrap</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0">
+              <i class="bi bi-server services-icon mb-3"></i>
+              <h5 class="card-title">Back-End & Databases</h5>
+              <ul class="list-unstyled text-start mx-auto" style="max-width: 250px;">
+                <li><i class="bi bi-caret-right-fill"></i> Python</li>
+                <li><i class="bi bi-caret-right-fill"></i> PHP</li>
+                <li><i class="bi bi-caret-right-fill"></i> SQL</li>
+                <li><i class="bi bi-caret-right-fill"></i> Node.js</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0">
+              <i class="bi bi-tools services-icon mb-3"></i>
+              <h5 class="card-title">Tools & Platforms</h5>
+              <ul class="list-unstyled text-start mx-auto" style="max-width: 250px;">
+                <li><i class="bi bi-caret-right-fill"></i> Git & GitHub</li>
+                <li><i class="bi bi-caret-right-fill"></i> Visual Studio Code</li>
+                <li><i class="bi bi-caret-right-fill"></i> Figma</li>
+                <li><i class="bi bi-caret-right-fill"></i> npm</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section text-white py-5">
+      <div class="container">
+        <h2 class="text-center section-title">Projects</h2>
+        <div class="row justify-content-center">
+
+            <div class="col-md-5 mb-4">
+                <div class="card p-3 shadow-sm border-0 projects-card h-100">
+                  <img src="project.png" class="card-img-top" alt="Pricing Page Project Image">
+                  <div class="card-body bg-white text-dark text-center">
+                    <h5 class="card-title">Bootstrap Pricing Page</h5>
+                    <p class="card-text">An interactive and responsive pricing page designed with Bootstrap, showcasing different subscription plans (Free, Pro, Enterprise) and their features clearly.</p>
+                    <a href="#" class="btn btn-outline-dark">MORE DETAILS</a>
+                  </div>
+                </div>
+            </div>
+
+            <div class="col-md-5 mb-4">
+                <div class="card p-3 shadow-sm border-0 projects-card h-100">
+                  <img src="project5.png" class="card-img-top" alt="Login Page Project Image">
+                  <div class="card-body bg-white text-dark text-center">
+                    <h5 class="card-title">Login Page Design</h5>
+                    <p class="card-text">A custom-designed login form with a unique layout and a focus on user experience. Created with pure HTML and CSS.</p>
+                    <a href="#" class="btn btn-outline-dark">MORE DETAILS</a>
+                  </div>
+                </div>
+            </div>
+    
+            <div class="col-md-5 mb-4">
+              <div class="card p-3 shadow-sm border-0 projects-card h-100">
+                <img src="project7.png" class="card-img-top" alt="Bootstrap Replication Project Image">
+                <div class="card-body bg-white text-dark text-center">
+                  <h5 class="card-title">Bootstrap Website Template</h5>
+                  <p class="card-text">A complete web page template built using Bootstrap components, including a navigation bar, a jumbotron, and a responsive layout with content columns.</p>
+                  <a href="#" class="btn btn-outline-dark">MORE DETAILS</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-5 mb-4">
+                <div class="card p-3 shadow-sm border-0 projects-card h-100">
+                  <img src="project9.png" class="card-img-top" alt="JavaScript Tasks Project Image">
+                  <div class="card-body bg-white text-dark text-center">
+                    <h5 class="card-title">Interactive JavaScript Tasks</h5>
+                    <p class="card-text">A collection of JavaScript projects demonstrating fundamental skills, including a "Guess the Number" game and a dynamic item list that adds and displays user input.</p>
+                    <a href="#" class="btn btn-outline-dark">MORE DETAILS</a>
+                  </div>
+                </div>
+            </div>
+
+            <div class="col-md-5 mb-4">
+                <div class="card p-3 shadow-sm border-0 projects-card h-100">
+                  <img src="project11.png" class="card-img-top" alt="React Vite App Project Image">
+                  <div class="card-body bg-white text-dark text-center">
+                    <h5 class="card-title">React + Vite Application</h5>
+                    <p class="card-text">A front-end application built with React and Vite, showcasing modern development practices for building dynamic user interfaces.</p>
+                    <a href="#" class="btn btn-outline-dark">MORE DETAILS</a>
+                  </div>
+                </div>
+            </div>
+            
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="text-center py-5">
+      <div class="container">
+        <h2 class="text-center section-title">Let's work together</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0 contact-card">
+              <i class="bi bi-telephone-fill contact-icon mb-3"></i>
+              <h5 class="card-title">Phone</h5>
+              <p class="card-text">+790000000</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card p-4 h-100 shadow-sm border-0 contact-card">
+              <i class="bi bi-envelope-fill contact-icon mb-3"></i>
+              <h5 class="card-title">Email</h5>
+              <p class="card-text">doha@gmail.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
